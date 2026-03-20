@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Permisos</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h2>Calculadora de Permisos</h2>
+
+    <!-- INPUT -->
+    <input type="text" id="permisos" placeholder="Ej: 777">
+
+    <h3>Usuario</h3>
+    <select id="user">
+        <option value="0">Sin permisos ( --- )</option>
+        <option value="1">Ejecución ( --x )</option>
+        <option value="2">Escritura ( -w- )</option>
+        <option value="3">Escritura + Ejecución ( -wx )</option>
+        <option value="4">Lectura ( r-- )</option>
+        <option value="5">Lectura + Ejecución ( r-x )</option>
+        <option value="6">Lectura + Escritura ( rw- )</option>
+        <option value="7">Todos ( rwx )</option>
+    </select>
+
+    <h3>Grupo</h3>
+    <select id="group">
+        <option value="0">Sin permisos ( --- )</option>
+        <option value="1">Ejecución ( --x )</option>
+        <option value="2">Escritura ( -w- )</option>
+        <option value="3">Escritura + Ejecución ( -wx )</option>
+        <option value="4">Lectura ( r-- )</option>
+        <option value="5">Lectura + Ejecución ( r-x )</option>
+        <option value="6">Lectura + Escritura ( rw- )</option>
+        <option value="7">Todos ( rwx )</option>
+    </select>
+
+    <h3>Otros</h3>
+    <select id="other">
+        <option value="0">Sin permisos ( --- )</option>
+        <option value="1">Ejecución ( --x )</option>
+        <option value="2">Escritura ( -w- )</option>
+        <option value="3">Escritura + Ejecución ( -wx )</option>
+        <option value="4">Lectura ( r-- )</option>
+        <option value="5">Lectura + Ejecución ( r-x )</option>
+        <option value="6">Lectura + Escritura ( rw- )</option>
+        <option value="7">Todos ( rwx )</option>
+    </select>
+
+    <h3 id="resultadoTexto"></h3>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
