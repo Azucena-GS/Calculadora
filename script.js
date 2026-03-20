@@ -5,27 +5,22 @@ let other = document.getElementById("other");
 let resultadoTexto = document.getElementById("resultadoTexto");
 
 
-// 🔒 BLOQUEAR TECLAS (solo 0-7 y máximo 3 dígitos)
 input.addEventListener("keypress", function (e) {
     let char = String.fromCharCode(e.which);
 
-    // Solo permitir números del 0 al 7
     if (!/[0-7]/.test(char)) {
         e.preventDefault();
     }
 
-    // Máximo 3 caracteres
     if (input.value.length >= 3) {
         e.preventDefault();
     }
 });
 
 
-// 👉 INPUT → SELECTS
 input.addEventListener("input", function () {
     let valor = input.value;
 
-    // Si no tiene 3 dígitos aún, no hace nada
     if (valor.length !== 3) {
         resultadoTexto.textContent = "";
         return;
@@ -43,7 +38,6 @@ input.addEventListener("input", function () {
 });
 
 
-// 👉 SELECTS → INPUT
 user.addEventListener("change", actualizarDesdeSelects);
 group.addEventListener("change", actualizarDesdeSelects);
 other.addEventListener("change", actualizarDesdeSelects);
@@ -58,7 +52,6 @@ function actualizarDesdeSelects() {
 }
 
 
-// 👉 TEXTO FINAL
 function actualizarTexto() {
     let texto = convertirPermiso(user.value) + " " +
                 convertirPermiso(group.value) + " " +
@@ -69,7 +62,6 @@ function actualizarTexto() {
 }
 
 
-// 👉 CONVERSIÓN
 function convertirPermiso(num) {
     switch (num) {
         case "0": return "---";
